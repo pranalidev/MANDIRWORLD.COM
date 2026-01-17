@@ -3,6 +3,7 @@ function toggleMenu(){
     nav.style.display = (nav.style.display === "block") ? "none" : "block";
 }
 
+
 function toggleMenu(){
     const nav = document.getElementById("mainNav");
 
