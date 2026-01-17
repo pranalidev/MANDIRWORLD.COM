@@ -10,3 +10,4 @@ RewriteRule ^(.+)$ $1.html [L,QSA]
 
 # Redirect /index to /
 RewriteRule ^index$ / [L,R=301]
+
