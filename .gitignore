@@ -1,0 +1,10 @@
+
+*.zip
+*.rar
+*.mp4
+*.psd
+*.dxf
+*.log
+*.sql
+.idea
+.vscode

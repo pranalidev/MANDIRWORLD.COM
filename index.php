@@ -79,7 +79,6 @@
     </div>
 </section>
 
-
 <section class="collections container">
 <h2>Our Mandir Collection</h2>
 <div class="grid3">

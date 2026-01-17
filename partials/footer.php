@@ -55,8 +55,6 @@
         <span>Jaipur, Rajasthan, India</span>
     </div>
 </div>
-
-
 </div>
 
 <div class="footer-bottom">
